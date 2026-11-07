@@ -11,6 +11,12 @@
 [![GitHub Forks](https://img.shields.io/github/forks/Sunagatov/Shorty-URL-Frontend?style=social)](https://github.com/Sunagatov/Shorty-URL-Frontend/network/members)
 [![Contributors](https://img.shields.io/github/contributors/Sunagatov/Shorty-URL-Frontend)](https://github.com/Sunagatov/Shorty-URL-Frontend/graphs/contributors)
 
+<p>
+  <a href="https://buymeacoffee.com/lucky_1uck">
+    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+  </a>
+</p>
+
 ---
 
 ## What this project is
@@ -257,6 +263,18 @@ Contributions are welcome.
 | Want a feature          | Open an issue or discussion                       |
 | Want to contribute code | Pick an issue and leave a comment before starting |
 | Large change            | Align on approach first                           |
+
+---
+
+## ☕ Support the project
+
+If this project helps you learn or inspires your own work, you can support its development.
+
+<p>
+  <a href="https://buymeacoffee.com/lucky_1uck">
+    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+  </a>
+</p>
 
 ---
 
