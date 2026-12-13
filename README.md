@@ -1,15 +1,15 @@
 # URL Shortener Frontend
 
-**A modern React frontend for URL shortening: fast, type-safe, and production-ready.**
+> **Legacy standalone client.** Development moved to the [URL Shortener monorepo](https://github.com/Sunagatov/URL-Shortener/tree/development/frontend). [Visit zuf.uk](https://zuf.uk/) or [report an issue](https://github.com/Sunagatov/URL-Shortener/issues).
 
 [Community](https://t.me/zufarexplained) |
-[Good First Issues](https://github.com/Sunagatov/Shorty-URL-Frontend/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
-[Issues](https://github.com/Sunagatov/Shorty-URL-Frontend/issues)
+[Good First Issues](https://github.com/Sunagatov/URL-Shortener/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
+[Issues](https://github.com/Sunagatov/URL-Shortener/issues)
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
-[![GitHub Stars](https://img.shields.io/github/stars/Sunagatov/Shorty-URL-Frontend)](https://github.com/Sunagatov/Shorty-URL-Frontend/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/Sunagatov/Shorty-URL-Frontend?style=social)](https://github.com/Sunagatov/Shorty-URL-Frontend/network/members)
-[![Contributors](https://img.shields.io/github/contributors/Sunagatov/Shorty-URL-Frontend)](https://github.com/Sunagatov/Shorty-URL-Frontend/graphs/contributors)
+[![GitHub Stars](https://img.shields.io/github/stars/Sunagatov/URL-Shortener-Frontend)](https://github.com/Sunagatov/URL-Shortener-Frontend/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/Sunagatov/URL-Shortener-Frontend?style=social)](https://github.com/Sunagatov/URL-Shortener-Frontend/network/members)
+[![Contributors](https://img.shields.io/github/contributors/Sunagatov/URL-Shortener-Frontend)](https://github.com/Sunagatov/URL-Shortener-Frontend/graphs/contributors)
 
 <p>
   <a href="https://buymeacoffee.com/lucky_1uck">
@@ -21,7 +21,7 @@
 
 ## What this project is
 
-Shorty URL Frontend is a React + TypeScript single-page application for the Shorty URL platform.
+URL Shortener Frontend is a React + TypeScript single-page application for the URL Shortener platform.
 
 It allows users to:
 
@@ -32,7 +32,7 @@ It allows users to:
 - use authenticated account pages protected by route guards
 - run unit, component, and Playwright E2E tests in a modern Vite-based setup
 
-This project communicates with the Shorty URL backend via REST API.
+This project communicates with the URL Shortener backend via REST API.
 
 ---
 
@@ -107,7 +107,7 @@ e2e/                 # Playwright tests
 
 - Node.js 20+ recommended
 - npm
-- Shorty URL backend running and reachable
+- URL Shortener backend running and reachable
 
 ---
 
@@ -132,8 +132,8 @@ Never commit real environment values.
 ## Local development
 
 ```bash
-git clone https://github.com/Sunagatov/Shorty-URL-Frontend.git
-cd Shorty-URL-Frontend
+git clone https://github.com/Sunagatov/URL-Shortener-Frontend.git
+cd URL-Shortener-Frontend
 npm install
 npm run dev
 ```
@@ -218,13 +218,13 @@ This repository includes Docker support for serving the built frontend with Ngin
 ### Build image
 
 ```bash
-docker build -t shorty-url-frontend .
+docker build -t url-shortener-frontend .
 ```
 
 ### Run container
 
 ```bash
-docker run --rm -p 8080:80 shorty-url-frontend
+docker run --rm -p 8080:80 url-shortener-frontend
 ```
 
 Then open:
@@ -255,26 +255,7 @@ http://localhost:8080
 
 ## Contributing
 
-Contributions are welcome.
-
-| Situation               | Action                                            |
-| ----------------------- | ------------------------------------------------- |
-| Found a bug             | Open an issue                                     |
-| Want a feature          | Open an issue or discussion                       |
-| Want to contribute code | Pick an issue and leave a comment before starting |
-| Large change            | Align on approach first                           |
-
----
-
-## ☕ Support the project
-
-If this project helps you learn or inspires your own work, you can support its development.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
+Send fixes and feature requests to [URL Shortener](https://github.com/Sunagatov/URL-Shortener).
 
 ---
 
@@ -290,4 +271,4 @@ Free for educational and personal use with attribution. Commercial use requires 
 
 - Telegram community: [Zufar Explained IT](https://t.me/zufarexplained)
 - Email: [zufar.sunagatov@gmail.com](mailto:zufar.sunagatov@gmail.com)
-- Issues: [GitHub Issues](https://github.com/Sunagatov/Shorty-URL-Frontend/issues)
+- Issues: [GitHub Issues](https://github.com/Sunagatov/URL-Shortener/issues)
