@@ -3,7 +3,6 @@
 > **Legacy standalone client.** Development moved to the [URL Shortener monorepo](https://github.com/Sunagatov/URL-Shortener/tree/development/frontend). [Visit zuf.uk](https://zuf.uk/) or [report an issue](https://github.com/Sunagatov/URL-Shortener/issues).
 
 [Community](https://t.me/zufarexplained) |
-[Good First Issues](https://github.com/Sunagatov/URL-Shortener/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
 [Issues](https://github.com/Sunagatov/URL-Shortener/issues)
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
@@ -105,7 +104,7 @@ e2e/                 # Playwright tests
 
 ## Requirements
 
-- Node.js 20+ recommended
+- Node.js 22.12+ in the 22.x line to match the Docker builder
 - npm
 - URL Shortener backend running and reachable
 
@@ -134,7 +133,7 @@ Never commit real environment values.
 ```bash
 git clone https://github.com/Sunagatov/URL-Shortener-Frontend.git
 cd URL-Shortener-Frontend
-npm install
+npm ci
 npm run dev
 ```
 
@@ -176,7 +175,10 @@ npm run test
 
 ### E2E tests
 
+Install the Chromium browser once for the current Playwright version.
+
 ```bash
+npx playwright install chromium
 npm run test:e2e
 ```
 
@@ -213,25 +215,16 @@ build/
 
 ## Docker
 
-This repository includes Docker support for serving the built frontend with Nginx.
-
-### Build image
-
-```bash
-docker build -t url-shortener-frontend .
-```
-
-### Run container
+Build from the directory containing this README. The browser uses the API
+address embedded at build time. Start the backend on port 8080 and stop any
+Vite server on port 3000 before starting Nginx.
 
 ```bash
-docker run --rm -p 8080:80 url-shortener-frontend
+docker build --build-arg REACT_APP_BACKEND_REST_API_URL=http://localhost:8080 -t url-shortener-frontend .
+docker run --rm -p 3000:80 url-shortener-frontend
 ```
 
-Then open:
-
-```text
-http://localhost:8080
-```
+Open `http://localhost:3000`. Rebuild the image if the API address changes.
 
 ---
 
@@ -248,7 +241,6 @@ http://localhost:8080
 
 - Google OAuth and GitHub OAuth are not wired yet
 - profile editing is not fully implemented
-- some feature documentation may still lag behind the code and should be updated incrementally
 - full E2E success depends on a compatible running backend
 
 ---
