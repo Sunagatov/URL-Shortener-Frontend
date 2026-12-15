@@ -1,22 +1,31 @@
-# URL Shortener Frontend
+<div align="center">
+  <h1>URL Shortener Frontend</h1>
+  <p><strong>🔗 Explore the standalone React client for creating short links and managing an account.</strong></p>
+  <p>
+    <a href="https://zuf.uk/">🌐 Open zuf.uk</a> ·
+    <a href="#main-routes">🗺️ Routes</a> ·
+    <a href="#local-development">🚀 Local setup</a> ·
+    <a href="#testing">🧪 Testing</a> ·
+    <a href="https://t.me/zufarexplained">💬 Community</a>
+  </p>
+  <p>
+    <a href="package.json"><img alt="React" src="https://img.shields.io/badge/React-106C70?style=flat-square"></a>
+    <a href="tsconfig.json"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-245CA6?style=flat-square"></a>
+  </p>
+  <p>
+    <a href="https://buymeacoffee.com/lucky_1uck">
+      <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+    </a>
+  </p>
+</div>
 
-> **Legacy standalone client.** Development moved to the [URL Shortener monorepo](https://github.com/Sunagatov/URL-Shortener/tree/development/frontend). [Visit zuf.uk](https://zuf.uk/) or [report an issue](https://github.com/Sunagatov/URL-Shortener/issues).
+> 📌 **Legacy client.** Active frontend development has moved to the [URL Shortener monorepo](https://github.com/Sunagatov/URL-Shortener/tree/development/frontend). Use its [issue tracker](https://github.com/Sunagatov/URL-Shortener/issues) for current behaviour.
 
-[Community](https://t.me/zufarexplained) |
-[Issues](https://github.com/Sunagatov/URL-Shortener/issues)
+## 🧭 Follow a saved link
 
-[![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
-[![GitHub Stars](https://img.shields.io/github/stars/Sunagatov/URL-Shortener-Frontend)](https://github.com/Sunagatov/URL-Shortener-Frontend/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/Sunagatov/URL-Shortener-Frontend?style=social)](https://github.com/Sunagatov/URL-Shortener-Frontend/network/members)
-[![Contributors](https://img.shields.io/github/contributors/Sunagatov/URL-Shortener-Frontend)](https://github.com/Sunagatov/URL-Shortener-Frontend/graphs/contributors)
+Start at `/` to see the public form. After signing in, open `/account/url-mappings` and choose a link. The details route uses `:urlHash` to identify the saved mapping.
 
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
-
----
+Compare the [browser tests](e2e) with the [client source](src). For the maintained version, see the [current frontend guide](https://github.com/Sunagatov/URL-Shortener/blob/development/frontend/README.md).
 
 ## What this project is
 
